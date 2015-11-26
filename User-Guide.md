@@ -1,5 +1,5 @@
 # Getting Started
-<p>The Textbook Exchange website can be found at: http://tbe_skyblue_m1.meteor.com/</p>
+<p>The Textbook Exchange website can be found [here](http://tbe_skyblue_m1.meteor.com/).</p>
 <p>In order to use the website, students must log in using their UH username and password.</p>
 
 # Textbook
