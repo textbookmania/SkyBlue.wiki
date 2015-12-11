@@ -1,9 +1,16 @@
 #Introduction
-This wiki is for users who just wish to use the web application.  If you wish to make your own changes and develop this web application further, click [here](https://github.com/textbookmania/SkyBlue/wiki/Developer-Guide).  This will take you to the developer wiki guide.
+This wiki is for users who just wish to use the web application.  However, note that this app is for the University of Hawaii at Manoa students only.  If you wish to make your own changes and develop this web application further, click [here](https://github.com/textbookmania/SkyBlue/wiki/Developer-Guide).  This will take you to the developer wiki guide.
 
 # Getting Started
 The Textbook Exchange website can be found [here](http://tbe-skyblue-test0.meteor.com/).
-<p>In order to use the website, students must log in using their UH username and password.  Upon logging in, a basic profile will be created for them.  Students may edit their own profile by adding their first and last name, username, and profile picture.  They can also indicate whether or not they want to contacted by email.</p>
+<img src="https://raw.githubusercontent.com/textbookmania/SkyBlue/master/doc/NotLoggedInHomepage.png" width="800">
+<p>In order to use the website and its features, users must log in using their UH username and password.  Users that do not log in can only see developer information, a user guide, a link to these wiki pages, and a link to our GitHub repository.</p>   
+
+## Logging In
+<p>Upon logging in, a basic profile will be created for the user.  Users may edit their own profile if they wish to.  This can be found by clicking on your username in the top right corner of your screen.</p> 
+<img src="https://raw.githubusercontent.com/textbookmania/SkyBlue/master/doc/EditProfile.PNG" width="800">
+<p>Users can add their first and last name, and a profile picture.  They can also indicate whether or not they want to contacted by email.</p>
+<img src="https://raw.githubusercontent.com/textbookmania/SkyBlue/master/doc/ProfilePage.png" width="800">
 
 # Textbook
 <p>The Textbook page is where students can view all of the ICS textbooks that are used in ICS courses.  The title, textbook cover, author, course, and ISBN of each textbook can be viewed.</p>
