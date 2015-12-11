@@ -11,9 +11,14 @@ The Textbook Exchange website can be found [here](http://tbe-skyblue-test0.meteo
 <img src="https://raw.githubusercontent.com/textbookmania/SkyBlue/master/doc/EditProfile.PNG" width="800">
 <p>Users can add their first and last name, and a profile picture.  They can also indicate whether or not they want to contacted by email.</p>
 <img src="https://raw.githubusercontent.com/textbookmania/SkyBlue/master/doc/ProfilePage.png" width="800">
+<p>Users can also access three additional features for logging in.</p>
+<img src="https://raw.githubusercontent.com/textbookmania/SkyBlue/master/doc/LoggedInNavbar.PNG" width="800">
 
 # Textbook
-<p>The Textbook page is where students can view all of the ICS textbooks that are used in ICS courses.  The title, textbook cover, author, course, and ISBN of each textbook can be viewed.</p>
+<p>The Textbook page is where users can view all of the ICS textbooks that offers can be made on.  The title, textbook cover, author, course, and ISBN of each textbook can be viewed.</p>
+<img src="https://raw.githubusercontent.com/textbookmania/SkyBlue/master/doc/TextbookPage.PNG" width="800">
+<p>To get to this page, click on the word "TEXTBOOK" on the screen in the navigation bar.</p>
+<img src="https://raw.githubusercontent.com/textbookmania/SkyBlue/master/doc/PointToTextbookPage.PNG" width="800">
 
 # Buy Offer
 <p>The Buy Offer page is where students can make an offer to buy an ICS textbook at a given price.  To do this, students will click on the Add button and pick the textbook they wish to purchase.  They will then be taken to a page that will list all sell offers of the chosen textbook.  From this list, students can choose an offer they want to take and contact the person who made the sell offer.  If there are no sell offers of the chosen textbook or there are no offers they wish to take, they can then make their buy offer and post it to the list of offers.  All buy offers have a deadline in which the offer must be made by.  If the deadline passes, the offer will be taken down from the list of buy offers.  Students may add their offer back onto the list if they wish.</p>
