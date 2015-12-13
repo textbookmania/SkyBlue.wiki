@@ -31,6 +31,7 @@ There are two types of offers you can make.  One is a buy offer where you can of
 <img src="https://raw.githubusercontent.com/textbookmania/SkyBlue/master/doc/PointToBuyOfferPage.PNG" width="800">
 <p>Here users can view a list of all of the buy offers they or other users have made.  In order to add a new buy offer, users can use the form to the left of the list.</p>
 <img src="https://raw.githubusercontent.com/textbookmania/SkyBlue/master/doc/AddBuyOffer.PNG" width="800">
-<p>Users can choose which textbook from the list they wish to buy, how much they are willing to buy it for, and what condition they would like the textbook in.  From here, they can either click "Submit" or "Match".
+<p>Users can choose which textbook from the list they wish to buy, how much they are willing to buy it for, and what condition they would like the textbook in.  From here, they can either click "Submit" or "Match".  "Submit" creates a new buy offer for the user and posts it to the list of buy offers.  "Match" helps make comparisons to similar sell offers.  For example, say I wanted to buy the textbook, "The C Programming Language 2nd Edition".  I would input that into the add form and press match.  It will then show you all the sell offers of that particular textbook.
+<img src="https://raw.githubusercontent.com/textbookmania/SkyBlue/master/doc/SellOfferMatchExample.PNG" width="800">
 
 ## Sell Offer
