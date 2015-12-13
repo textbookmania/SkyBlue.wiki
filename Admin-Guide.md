@@ -17,4 +17,9 @@
 <img src="https://raw.githubusercontent.com/textbookmania/SkyBlue/master/doc/AddTextbook.PNG" width="800">
 
 ## Edit Textbook Information
-<p></p>
+<p>Admins are also allowed to edit the information of a textbook listed.  To do this, click on the edit button of the textbook page.</p>
+<img src="https://raw.githubusercontent.com/textbookmania/SkyBlue/master/doc/AdminEdit.PNG" width="800">
+
+## Delete Textbook
+<p>Admins are also allowed to delete a textbook listed.  To do this, click on the delete button of the textbook page.</p>
+<img src="https://raw.githubusercontent.com/textbookmania/SkyBlue/master/doc/AdminDelete.PNG" width="800">
