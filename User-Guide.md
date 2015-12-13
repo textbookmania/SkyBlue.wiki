@@ -69,5 +69,5 @@ There are two types of offers you can make.  One is a buy offer where you can of
 <p>To get to this page, click on your username in the top right corner of your screen</p>
 <img src="https://raw.githubusercontent.com/textbookmania/SkyBlue/master/doc/ViewOffer.PNG" width="800">
 <p>Users should also note that red expiration dates mean that the offer is expired and taken off its respected offer page.  To renew the offer, press the edit/renew button next to the expired offer and resubmit it.</p>
-<p>(Add pic here)</p>
+<img src="https://raw.githubusercontent.com/textbookmania/SkyBlue/master/doc/Expiration.PNG" width="800">
 [Back to top](https://github.com/textbookmania/SkyBlue/wiki/User-Guide)
