@@ -26,6 +26,7 @@ The Textbook Exchange website can be found [here](http://skyblue_m4.meteor.com/)
 <img src="https://raw.githubusercontent.com/textbookmania/SkyBlue/master/doc/ProfilePage.png" width="800">
 <p>Users can also access three additional features for logging in.</p>
 <img src="https://raw.githubusercontent.com/textbookmania/SkyBlue/master/doc/LoggedInNavbar.PNG" width="800">
+<p></p>
 [Back to top](https://github.com/textbookmania/SkyBlue/wiki/User-Guide)
 
 # Textbook
@@ -33,6 +34,7 @@ The Textbook Exchange website can be found [here](http://skyblue_m4.meteor.com/)
 <img src="https://raw.githubusercontent.com/textbookmania/SkyBlue/master/doc/TextbookPage.PNG" width="800">
 <p>To get to this page, click on the word "TEXTBOOK" on the screen in the navigation bar.</p>
 <img src="https://raw.githubusercontent.com/textbookmania/SkyBlue/master/doc/PointToTextbookPage.PNG" width="800">
+<p></p>
 [Back to top](https://github.com/textbookmania/SkyBlue/wiki/User-Guide)
 
 # Offers
@@ -70,4 +72,5 @@ The Textbook Exchange website can be found [here](http://skyblue_m4.meteor.com/)
 <img src="https://raw.githubusercontent.com/textbookmania/SkyBlue/master/doc/ViewOffer.PNG" width="800">
 <p>Users should also note that red expiration dates mean that the offer is expired and taken off its respected offer page.  To renew the offer, press the edit/renew button next to the expired offer and resubmit it.</p>
 <img src="https://raw.githubusercontent.com/textbookmania/SkyBlue/master/doc/Expiration.PNG" width="800">
+<p></p>
 [Back to top](https://github.com/textbookmania/SkyBlue/wiki/User-Guide)
