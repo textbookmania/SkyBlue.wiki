@@ -1,1 +1,20 @@
 # Admin
+<p>If you are a developer that wishes to change or further develop this web application, something that you may wish to do is make yourself an admin.  As an admin, you gave some addition features to help maintain the site.</p>
+
+## Registering as an Admin
+<p>To register as an admin, go to the `config` folder and access the `settings.development.json` file.  Here, you can add your username to the list of "admin_users" as shown below.</p>
+<img src="https://raw.githubusercontent.com/textbookmania/SkyBlue/master/doc/AdminList.PNG" width="150">
+<p>You will know if you have admin power if you have a wrench by your username when you log in.</p>
+<img src="https://raw.githubusercontent.com/textbookmania/SkyBlue/master/doc/AdminWrench.PNG" width="800">
+
+# Admin Features
+<p>The following section describes features that admins gain.</p>
+
+## Adding to the Textbook List
+<p>Admins are allowed to add new textbooks to the textbook list.</p>  
+<img src="https://raw.githubusercontent.com/textbookmania/SkyBlue/master/doc/AddTextbookPage.PNG" width="800">
+<p>To do this, click on your username in the top right corner of the screen.  Then click on "ADD TEXTBOOK".</p>
+<img src="https://raw.githubusercontent.com/textbookmania/SkyBlue/master/doc/AddTextbook.PNG" width="800">
+
+## Edit Textbook Information
+<p></p>
