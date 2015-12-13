@@ -9,6 +9,8 @@
 
 #Introduction
 This wiki is for users who just wish to use the web application.  However, note that this app is for the University of Hawaii at Manoa students only.  If you wish to make your own changes and develop this web application further, click [here](https://github.com/textbookmania/SkyBlue/wiki/Developer-Guide).  This will take you to the developer wiki guide.
+<p></p>
+[Back to top](https://github.com/textbookmania/SkyBlue/wiki/User-Guide)
 
 # Getting Started
 The Textbook Exchange website can be found [here](http://skyblue_m4.meteor.com/).
