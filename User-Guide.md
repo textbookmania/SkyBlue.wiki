@@ -64,7 +64,7 @@ The Textbook Exchange website can be found [here](http://skyblue_m4.meteor.com/)
 [Back to top](https://github.com/textbookmania/SkyBlue/wiki/User-Guide)
 
 ## Viewing Offers
-<p>Users may also view all buy and sell offers they have made.</p>
+<p>Users may also view, edit, and delete all buy and sell offers they have made.</p>
 <img src="https://raw.githubusercontent.com/textbookmania/SkyBlue/master/doc/ViewOfferPage.PNG" width="800">
 <p>To get to this page, click on your username in the top right corner of your screen</p>
 <img src="https://raw.githubusercontent.com/textbookmania/SkyBlue/master/doc/ViewOffer.PNG" width="800">
