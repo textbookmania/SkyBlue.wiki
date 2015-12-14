@@ -3,6 +3,7 @@
 3. [Template Applications](https://github.com/textbookmania/SkyBlue/wiki/Developer-Guide#template-applications) 
 4. [Collections](https://github.com/textbookmania/SkyBlue/wiki/Developer-Guide#collections) 
 5. [Creating Forms](https://github.com/textbookmania/SkyBlue/wiki/Developer-Guide#creating-forms) 
+6. [Deleting an Offer](https://github.com/textbookmania/SkyBlue/wiki/Developer-Guide#deleting-an-offer) 
 
 ##Packages
 Textbook Exchange has a variety of packages that makes the program what is it.  To understand the purpose of these packages, here are a list of the important ones below:  
@@ -63,4 +64,10 @@ Here is an example by **AddBuyOffer**:
     </div>
 {{/autoForm}}`  
 
-This script will pull up the adQuickFields template created by the package.  The collection variable is given the name of the collection and an ID for when a successful insert has been made.  The type is defined as method and also specifies that we are looking for the meteor method called "addBuyOffer" that is found within the collections file.  We then generate the fields to be inserted and the buttons for submitting the files.  To generate edit forms, this follows the same course as addBuyOffer.
+This script will pull up the adQuickFields template created by the package.  The collection variable is given the name of the collection and an ID for when a successful insert has been made.  The type is defined as method and also specifies that we are looking for the meteor method called "addBuyOffer" that is found within the collections file.  We then generate the fields to be inserted and the buttons for submitting the files.  To generate edit forms, this follows the same course as addBuyOffer.  
+[Back to top](https://github.com/textbookmania/SkyBlue/wiki/Developer-Guide)  
+***
+##Deleting an Offer
+First and foremost, we must be able to view a table.  The generic way to find all tables is to use `return BuyOffer.find();`.  We then add the `#each NAME` script to iterate through all the instances of the collection.  As such, we are able to find the id of all items in the list.  Because of that, we can create a delete button that when clicked, will call the delete method created in the collections file.  To view an example of the the function works, take a look at the "View Your Offers" directory.  
+[Back to top](https://github.com/textbookmania/SkyBlue/wiki/Developer-Guide)  
+***
