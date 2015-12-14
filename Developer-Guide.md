@@ -1,5 +1,5 @@
 #**Textbook's Exchange Developer's Guide**
-1. [Packages](https://github.com/textbookmania/SkyBlue/wiki/Developer-Guide/_edit#packages)
+1. [Packages](https://github.com/textbookmania/SkyBlue/wiki/Developer-Guide#packages)
 
 ##Packages
 Textbook Exchange has a variety of packages that makes the program what is it.  To understand the purpose of these packages, here are a list of the important ones below:  
