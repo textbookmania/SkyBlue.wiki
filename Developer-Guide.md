@@ -26,3 +26,11 @@ A simple package used to format dates within our collections.
 Seeds are used to initialize the system with default items for getting started with.  Accounts holds the function to validate new users.  BuyOffer and SellOffer holds an array with offers created by the admins.  You may add more offers or delete the offers to your liking.  Textbook holds seeds for UH Manoa's ICS textbooks.  This can be readjusted for books required by your department.  
 ***  
 ## Template Applications
+All templates in our project relies on Meteor and thus relies mostly on JavaScript.  Because of the use of templates, we are able to fit many HTML templates into one page - making for a cleaner and clearer coding format.
+####**CasLogin**  
+This template holds the accounts login button found in the right most side of the navigation bar.  To add more options to the dropdown menu, add an `<li>` tag to the dropdown-menu class.  To link, make sure to route the template and use the function: pathFor.  In example: `{{ pathFor 'ViewYourOffers' }}`  
+####**Layout: Header, Home, Footer**
+Layout is used by Meteor to layout all pages of the program, thus modifications to any part of the layout will be changed for all pages.  The header holds the navigation bar for all pages.  To add more links to the header, add an `<li>` tag under `<ul class="nav navbar-nav">`.  `<ul class="nav navbar-nav navbar-right">` holds all the functions for administrators.  Therefore, it is only visible to admins and not students.  Add as much `<li>` tags as you wish!
+####**IfLoggedIn**  
+Used to authenticate users.  If a user is not logged on for pages that have the `{{#IfLoggedIn}}` script, then this page will show up and alert the user that they must log on.  
+***
