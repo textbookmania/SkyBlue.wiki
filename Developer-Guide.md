@@ -2,6 +2,7 @@
 2. [Seeds](https://github.com/textbookmania/SkyBlue/wiki/Developer-Guide#seeds) 
 3. [Template Applications](https://github.com/textbookmania/SkyBlue/wiki/Developer-Guide#template-applications) 
 4. [Collections](https://github.com/textbookmania/SkyBlue/wiki/Developer-Guide#collections) 
+5. [Creating Forms](https://github.com/textbookmania/SkyBlue/wiki/Developer-Guide#creating-forms) 
 
 ##Packages
 Textbook Exchange has a variety of packages that makes the program what is it.  To understand the purpose of these packages, here are a list of the important ones below:  
@@ -50,3 +51,13 @@ Currently, we have the following meteor methods: addBuyOffer, editBuyOffer, and 
 The schema is used to describe the keys and values of a collection.  When in conjunction with the auto-form, the schema helps to validate the input inserted by the user before an item is inserted or updated.  For BuyOffer, we have: book, offer, condition, expirationDate, and studentID.  To add more keys, use studentID as a guideline to insert.  Label is the key's name to be displayed when generating the auto-form.  The type is the type of input that the form will be looking for.  A boolean is also used to determine whether a value must be given to the key.  
 [Back to top](https://github.com/textbookmania/SkyBlue/wiki/Developer-Guide)  
 ***
+##Creating Forms
+Because we use the [aldeed:autoform](http://autoform.meteor.com) package, it is very simple to add and edit items in a collection.  Since we've created the functions in the collections file, we can just call it using the script given by the package.  In addition to the auto-form template, we've created a hook for the form.  This is used to route the user to another page when they have successfully added an item to the collection.  Here is an example by AddBuyOffer:  
+`{{#autoForm collection="BuyOffer" id="AddBuyOfferForm" type="method" meteormethod="addBuyOffer"}}  
+{{> afQuickFields book="book" offer="offer" condition="condition" }}
+    <div>
+      <button type="submit" class="btn btn-primary">Submit</button>
+      <button type="button" class="btn btn-primary matches">Match</button>
+    </div>
+{{/autoForm}}`  
+This script will pull up the adQuickFields template created by the package.  The collection variable is given the name of the collection and an ID for when a successful insert has been made.  The type is defined as method and also specifies that we are looking for the meteor method called "addBuyOffer" that is found within the collections file.  We then generate the fields to be inserted and the buttons for submitting the files.  To generate edit forms, this follows the same course as addBuyOffer.
