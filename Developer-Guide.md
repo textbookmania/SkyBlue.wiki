@@ -1,5 +1,6 @@
 #**Textbook's Exchange Developer's Guide**
-1. [Packages](https://github.com/textbookmania/SkyBlue/wiki/Developer-Guide#packages)
+1. [Packages](https://github.com/textbookmania/SkyBlue/wiki/Developer-Guide#packages)  
+2. [Seeds](https://github.com/textbookmania/SkyBlue/wiki/Developer-Guide#seeds) 
 
 ##Packages
 Textbook Exchange has a variety of packages that makes the program what is it.  To understand the purpose of these packages, here are a list of the important ones below:  
@@ -19,4 +20,9 @@ This package is used as an extension to accounts-password.  Instead of signing u
 Along with students, our program would also like to have additional roles to the system.  In which case, the "admin" role.  Some functions should not be for everyone and therefore, the package allows us to have a separation between parties.  To add yourself to the admin role, go to **/config/** and insert your username to the admin_users and allowed_users list.  Note, this only works for UH students only.  Please change the baseUrl and loginUrl that meets your university's CAS in order to the run the program properly.  
 
 ####[**momentjs:moment**](http://momentjs.com)
-A simple package used to format dates within our collections.
+A simple package used to format dates within our collections.  
+***  
+## Seeds  
+Seeds are used to initialize the system with default items for getting started with.  Accounts holds the function to validate new users.  BuyOffer and SellOffer holds an array with offers created by the admins.  You may add more offers or delete the offers to your liking.  Textbook holds seeds for UH Manoa's ICS textbooks.  This can be readjusted for books required by your department.  
+***  
+## Template Applications
