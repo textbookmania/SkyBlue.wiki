@@ -1,7 +1,7 @@
 #**Textbook's Exchange Developer's Guide**
 1. [Packages](https://github.com/textbookmania/SkyBlue/wiki/Developer-Guide#packages)  
 2. [Seeds](https://github.com/textbookmania/SkyBlue/wiki/Developer-Guide#seeds) 
-3. [Template Applications](https://github.com/textbookmania/SkyBlue/wiki/Developer-Guide#template-applications) 
+3. [Template Applications](https://github.com/textbookmania/SkyBlue/wiki/Developer-Guide#template_applications) 
 
 ##Packages
 Textbook Exchange has a variety of packages that makes the program what is it.  To understand the purpose of these packages, here are a list of the important ones below:  
