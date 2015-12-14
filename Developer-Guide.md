@@ -1,1 +1,21 @@
-***
+#**Textbook's Exchange Developer's Guide**
+
+Textbook Exchange has a variety of packages that makes the program what is it.  To understand the purpose of these packages, here are a list of the important ones below:  
+####[**aldeed:autoform and aldeed:collection2**](http://autoform.meteor.com)  
+The auto-form allows us to create forms with ease.  Textbook Exchange has four collections: Accounts, BuyOffer, SellOffer, and Textbook.  These collections can be found in **app/server/seeds/**.  Because of the amount of collections, auto-form and collection2 is needed to provide an easier coding system for the developers.
+
+####[**iron:router**](http://iron-meteor.github.io/iron-router/)  
+The use of this package makes transitioning to different pages easier.  Each template is given a link that associated with the website.  As such, users can navigate through the website by their unique URL.  You may find the directory for all routers at **app/client/lib/router/**.  In the file, you will find many Router configurations.  This is used on all collections to wait for the collection to be loaded.  If it is not configured, the page will not be loaded properly as the data is not being processed.  
+
+####[**ian:accounts-ui-bootstrap-3 & accounts-password**](https://www.meteor.com/accounts)  
+Accounts-ui and accounts-password goes hand in hand when wanting to create an accounts system for users.  This package will provide the needs for creating a user, signing up, and validation.  
+
+####[**atoy40:accounts-cas**](https://github.com/atoy40/meteor-accounts-cas)  
+This package is used as an extension to accounts-password.  Instead of signing up for an account, the user must sign in using their CAS login.  In which case, this system will be using University of Hawaii's account system.  To change it to your University's accounts system, locate the settings development file at **/config/**.  Change the baseUrl and loginUrl to the CAS URL of your choice.  
+
+####[**alanning:roles**](https://github.com/alanning/meteor-roles)  
+Along with students, our program would also like to have additional roles to the system.  In which case, the "admin" role.  Some functions should not be for everyone and therefore, the package allows us to have a separation between parties.  To add yourself to the admin role, go to **/config/** and insert your username to the admin_users and allowed_users list.  Note, this only works for UH students only.  Please change the baseUrl and loginUrl that meets your university's CAS in order to the run the program properly.  
+
+####[**momentjs:moment**](http://momentjs.com)
+A simple package used to format dates within our collections.
+
