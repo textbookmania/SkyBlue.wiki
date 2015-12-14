@@ -1,5 +1,7 @@
 #**Textbook's Exchange Developer's Guide**
+1. [Packages](https://github.com/textbookmania/SkyBlue/wiki/Developer-Guide/_edit#packages)
 
+##Packages
 Textbook Exchange has a variety of packages that makes the program what is it.  To understand the purpose of these packages, here are a list of the important ones below:  
 ####[**aldeed:autoform and aldeed:collection2**](http://autoform.meteor.com)  
 The auto-form allows us to create forms with ease.  Textbook Exchange has four collections: Accounts, BuyOffer, SellOffer, and Textbook.  These collections can be found in **app/server/seeds/**.  Because of the amount of collections, auto-form and collection2 is needed to provide an easier coding system for the developers.
@@ -18,4 +20,3 @@ Along with students, our program would also like to have additional roles to the
 
 ####[**momentjs:moment**](http://momentjs.com)
 A simple package used to format dates within our collections.
-
