@@ -11,8 +11,15 @@
 [Back to top](https://github.com/textbookmania/SkyBlue/wiki/Admin-Guide)
 
 ## Registering as an Admin
-<p>To register as an admin, go to the `config` folder and access the `settings.development.json` file.  Here, you can add your username to the list of "admin_users" as shown below.</p>
-<img src="https://raw.githubusercontent.com/textbookmania/SkyBlue/master/doc/AdminList.PNG" width="150">
+To register as an admin, go to the **/config/** folder and access the **settings.development.json** file.  Here, you can add your username to the list of "admin_users" as shown below.
+<p></p>
+```
+"admin_users": [
+   "aljonp",
+   "khongnaw",
+   "kayama"
+]
+```
 <p>You will know if you have admin power if you have a wrench by your username when you log in.</p>
 <img src="https://raw.githubusercontent.com/textbookmania/SkyBlue/master/doc/AdminWrench.PNG" width="800">
 <p></p>
