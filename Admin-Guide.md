@@ -46,7 +46,7 @@ To register as an admin, go to the **/config/** folder and access the **settings
 
 ## Delete Textbook
 <p>Admins are also allowed to delete a textbook listed.  To do this, click on the delete button of the textbook page.</p>
-<img src="https://raw.githubusercontent.com/textbookmania/SkyBlue/bb0a01dcc5c3e8f9f027a33fe2657317a0c5f084/doc/AdminDelete.PNG" width="800">
+<img src="https://raw.githubusercontent.com/textbookmania/SkyBlue/master/doc/AdminDelete.PNG" width="800">
 <p></p>
 [Back to top](https://github.com/textbookmania/SkyBlue/wiki/Admin-Guide)
 
