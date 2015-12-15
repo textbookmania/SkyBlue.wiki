@@ -39,19 +39,19 @@ To register as an admin, go to the **/config/** folder and access the **settings
 [Back to top](https://github.com/textbookmania/SkyBlue/wiki/Admin-Guide)
 
 ## Edit Textbook Information
-<p>Admins are also allowed to edit the information of a textbook listed.  To do this, click on the edit button of the textbook page.</p>
+<p>Admins are allowed to edit the information of a textbook listed.  To do this, click on the edit button of the textbook page.</p>
 <img src="https://raw.githubusercontent.com/textbookmania/SkyBlue/master/doc/AdminEdit.PNG" width="800">
 <p></p>
 [Back to top](https://github.com/textbookmania/SkyBlue/wiki/Admin-Guide)
 
 ## Delete Textbook
-<p>Admins are also allowed to delete a textbook listed.  To do this, click on the delete button of the textbook page.</p>
+<p>Admins are allowed to delete a textbook listed.  To do this, click on the delete button of the textbook page.</p>
 <img src="https://raw.githubusercontent.com/textbookmania/SkyBlue/master/doc/AdminDelete.PNG" width="800">
 <p></p>
 [Back to top](https://github.com/textbookmania/SkyBlue/wiki/Admin-Guide)
 
 ## View Students
-<p>Admins are also allowed to view who's using the web application.</p>
+<p>Admins are allowed to view who's using the web application.</p>
 <img src="https://raw.githubusercontent.com/textbookmania/SkyBlue/master/doc/StudentList.PNG" width="800">
 <p>To do this, click on your username in the top right corner of the screen.  Then click on "VIEW STUDENTS".</p>
 <img src="https://github.com/textbookmania/SkyBlue/blob/master/doc/ViewStudents.PNG" width="800">
@@ -59,7 +59,7 @@ To register as an admin, go to the **/config/** folder and access the **settings
 [Back to top](https://github.com/textbookmania/SkyBlue/wiki/Admin-Guide)
 
 ## Banning Students
-<p>Admins are also allowed to ban students from using the web application.</p>
+<p>Admins are allowed to ban students from using the web application.</p>
 <img src="https://raw.githubusercontent.com/textbookmania/SkyBlue/master/doc/Banning.PNG" width="800">
-<p></p>
+<p>The student name will move from the student list to the banned list.  If the admin desires it, they can unban the banned person.</p>
 [Back to top](https://github.com/textbookmania/SkyBlue/wiki/Admin-Guide)
