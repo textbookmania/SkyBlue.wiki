@@ -1,10 +1,10 @@
-* [Admin](https://github.com/textbookmania/SkyBlue/wiki/Admin-Guide#admin)
-* [Registering as an Admin](https://github.com/textbookmania/SkyBlue/wiki/Admin-Guide#registering-as-an-admin)
-* [Admin Features](https://github.com/textbookmania/SkyBlue/wiki/Admin-Guide#admin-features)
-* [Adding to the Textbook List](https://github.com/textbookmania/SkyBlue/wiki/Admin-Guide#adding-to-the-textbook-list)
-* [Edit Textbook Information](https://github.com/textbookmania/SkyBlue/wiki/Admin-Guide#edit-textbook-information)
-* [Delete Textbook](https://github.com/textbookmania/SkyBlue/wiki/Admin-Guide#delete-textbook)
-* [View Students](https://github.com/textbookmania/SkyBlue/wiki/Admin-Guide#view-students)
+1. [Admin](https://github.com/textbookmania/SkyBlue/wiki/Admin-Guide#admin)
+2. [Registering as an Admin](https://github.com/textbookmania/SkyBlue/wiki/Admin-Guide#registering-as-an-admin)
+3. [Admin Features](https://github.com/textbookmania/SkyBlue/wiki/Admin-Guide#admin-features)
+4. [Adding to the Textbook List](https://github.com/textbookmania/SkyBlue/wiki/Admin-Guide#adding-to-the-textbook-list)
+5. [Edit Textbook Information](https://github.com/textbookmania/SkyBlue/wiki/Admin-Guide#edit-textbook-information)
+6. [Delete Textbook](https://github.com/textbookmania/SkyBlue/wiki/Admin-Guide#delete-textbook)
+7. [View Students](https://github.com/textbookmania/SkyBlue/wiki/Admin-Guide#view-students)
 
 # Admin
 <p>If you are a developer that wishes to change or further develop this web application, something that you may wish to do is make yourself an admin.  As an admin, you gave some addition features to help maintain the site.</p>
