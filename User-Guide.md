@@ -1,11 +1,11 @@
-* [Introduction](https://github.com/textbookmania/SkyBlue/wiki/User-Guide#introduction)
-* [Getting Started](https://github.com/textbookmania/SkyBlue/wiki/User-Guide#getting-started)
-* [Logging In](https://github.com/textbookmania/SkyBlue/wiki/User-Guide#logging-in)
-* [Textbook](https://github.com/textbookmania/SkyBlue/wiki/User-Guide#textbook)
-* [Offers](https://github.com/textbookmania/SkyBlue/wiki/User-Guide#offers)
-* [Buy Offer](https://github.com/textbookmania/SkyBlue/wiki/User-Guide#buy-offer)
-* [Sell Offer](https://github.com/textbookmania/SkyBlue/wiki/User-Guide#sell-offer)
-* [Viewing Offers](https://github.com/textbookmania/SkyBlue/wiki/User-Guide#viewing-offers)
+1. [Introduction](https://github.com/textbookmania/SkyBlue/wiki/User-Guide#introduction)
+2. [Getting Started](https://github.com/textbookmania/SkyBlue/wiki/User-Guide#getting-started)
+3. [Logging In](https://github.com/textbookmania/SkyBlue/wiki/User-Guide#logging-in)
+4. [Textbook](https://github.com/textbookmania/SkyBlue/wiki/User-Guide#textbook)
+5. [Offers](https://github.com/textbookmania/SkyBlue/wiki/User-Guide#offers)
+6. [Buy Offer](https://github.com/textbookmania/SkyBlue/wiki/User-Guide#buy-offer)
+7. [Sell Offer](https://github.com/textbookmania/SkyBlue/wiki/User-Guide#sell-offer)
+8. [Viewing Offers](https://github.com/textbookmania/SkyBlue/wiki/User-Guide#viewing-offers)
 
 #Introduction
 This wiki is for users who just wish to use the web application.  However, note that this app is for the University of Hawaii at Manoa students only.  If you wish to make your own changes and develop this web application further, click [here](https://github.com/textbookmania/SkyBlue/wiki/Developer-Guide).  This will take you to the developer wiki guide.
