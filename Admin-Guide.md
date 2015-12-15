@@ -5,6 +5,7 @@
 5. [Edit Textbook Information](https://github.com/textbookmania/SkyBlue/wiki/Admin-Guide#edit-textbook-information)
 6. [Delete Textbook](https://github.com/textbookmania/SkyBlue/wiki/Admin-Guide#delete-textbook)
 7. [View Students](https://github.com/textbookmania/SkyBlue/wiki/Admin-Guide#view-students)
+8. [Banning Students](https://github.com/textbookmania/SkyBlue/wiki/Admin-Guide#banning-students)
 
 # Admin
 <p>If you are a developer that wishes to change or further develop this web application, something that you may wish to do is make yourself an admin.  As an admin, you gave some addition features to help maintain the site.</p>
@@ -54,5 +55,11 @@ To register as an admin, go to the **/config/** folder and access the **settings
 <img src="https://raw.githubusercontent.com/textbookmania/SkyBlue/master/doc/StudentList.PNG" width="800">
 <p>To do this, click on your username in the top right corner of the screen.  Then click on "VIEW STUDENTS".</p>
 <img src="https://github.com/textbookmania/SkyBlue/blob/master/doc/ViewStudents.PNG" width="800">
+<p></p>
+[Back to top](https://github.com/textbookmania/SkyBlue/wiki/Admin-Guide)
+
+## Banning Students
+<p>Admins are also allowed to ban students from using the web application.</p>
+<img src="https://raw.githubusercontent.com/textbookmania/SkyBlue/master/doc/Banning.PNG" width="800">
 <p></p>
 [Back to top](https://github.com/textbookmania/SkyBlue/wiki/Admin-Guide)
