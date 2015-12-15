@@ -1,9 +1,9 @@
-1. [Packages](https://github.com/textbookmania/SkyBlue/wiki/Developer-Guide#packages)  
-2. [Seeds](https://github.com/textbookmania/SkyBlue/wiki/Developer-Guide#seeds) 
-3. [Template Applications](https://github.com/textbookmania/SkyBlue/wiki/Developer-Guide#template-applications) 
-4. [Collections](https://github.com/textbookmania/SkyBlue/wiki/Developer-Guide#collections) 
-5. [Creating Forms](https://github.com/textbookmania/SkyBlue/wiki/Developer-Guide#creating-forms) 
-6. [Deleting an Offer](https://github.com/textbookmania/SkyBlue/wiki/Developer-Guide#deleting-an-offer) 
+* [Packages](https://github.com/textbookmania/SkyBlue/wiki/Developer-Guide#packages)  
+* [Seeds](https://github.com/textbookmania/SkyBlue/wiki/Developer-Guide#seeds) 
+* [Template Applications](https://github.com/textbookmania/SkyBlue/wiki/Developer-Guide#template-applications) 
+* [Collections](https://github.com/textbookmania/SkyBlue/wiki/Developer-Guide#collections) 
+* [Creating Forms](https://github.com/textbookmania/SkyBlue/wiki/Developer-Guide#creating-forms) 
+* [Deleting an Offer](https://github.com/textbookmania/SkyBlue/wiki/Developer-Guide#deleting-an-offer) 
 
 ##Packages
 Textbook Exchange has a variety of packages that makes the program what is it.  To understand the purpose of these packages, here are a list of the important ones below:  
