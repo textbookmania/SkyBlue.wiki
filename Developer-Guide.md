@@ -1,9 +1,10 @@
-* [Packages](https://github.com/textbookmania/SkyBlue/wiki/Developer-Guide#packages)  
-* [Seeds](https://github.com/textbookmania/SkyBlue/wiki/Developer-Guide#seeds) 
-* [Template Applications](https://github.com/textbookmania/SkyBlue/wiki/Developer-Guide#template-applications) 
-* [Collections](https://github.com/textbookmania/SkyBlue/wiki/Developer-Guide#collections) 
-* [Creating Forms](https://github.com/textbookmania/SkyBlue/wiki/Developer-Guide#creating-forms) 
-* [Deleting an Offer](https://github.com/textbookmania/SkyBlue/wiki/Developer-Guide#deleting-an-offer) 
+1. [Packages](https://github.com/textbookmania/SkyBlue/wiki/Developer-Guide#packages)  
+2. [Seeds](https://github.com/textbookmania/SkyBlue/wiki/Developer-Guide#seeds) 
+3. [Template Applications](https://github.com/textbookmania/SkyBlue/wiki/Developer-Guide#template-applications) 
+4. [Collections](https://github.com/textbookmania/SkyBlue/wiki/Developer-Guide#collections) 
+5. [Creating Forms](https://github.com/textbookmania/SkyBlue/wiki/Developer-Guide#creating-forms) 
+6. [Deleting an Offer](https://github.com/textbookmania/SkyBlue/wiki/Developer-Guide#deleting-an-offer) 
+7. [Matching an Offer](https://github.com/textbookmania/SkyBlue/wiki/Developer-Guide#matching-an-offer) 
 
 ##Packages
 Textbook Exchange has a variety of packages that makes the program what is it.  To understand the purpose of these packages, here are a list of the important ones below:  
@@ -56,15 +57,13 @@ The schema is used to describe the keys and values of a collection.  When in con
 Because we use the [aldeed:autoform](http://autoform.meteor.com) package, it is very simple to add and edit items in a collection.  Since we've created the functions in the collections file, we can just call it using the script given by the package.  In addition to the auto-form template, we've created a hook for the form.  This is used to route the user to another page when they have successfully added an item to the collection.  
 
 Here is an example by **AddBuyOffer**:  
-```
-{{#autoForm collection="BuyOffer" id="AddBuyOfferForm" type="method" meteormethod="addBuyOffer"}}  
+`{{#autoForm collection="BuyOffer" id="AddBuyOfferForm" type="method" meteormethod="addBuyOffer"}}  
 {{> afQuickFields book="book" offer="offer" condition="condition" }}
     <div>
       <button type="submit" class="btn btn-primary">Submit</button>
       <button type="button" class="btn btn-primary matches">Match</button>
     </div>
-{{/autoForm}}  
-```
+{{/autoForm}}`  
 
 This script will pull up the adQuickFields template created by the package.  The collection variable is given the name of the collection and an ID for when a successful insert has been made.  The type is defined as method and also specifies that we are looking for the meteor method called "addBuyOffer" that is found within the collections file.  We then generate the fields to be inserted and the buttons for submitting the files.  To generate edit forms, this follows the same course as addBuyOffer.  
 [Back to top](https://github.com/textbookmania/SkyBlue/wiki/Developer-Guide)  
@@ -73,3 +72,7 @@ This script will pull up the adQuickFields template created by the package.  The
 First and foremost, we must be able to view a table.  The generic way to find all tables is to use `return BuyOffer.find();`.  We then add the `#each NAME` script to iterate through all the instances of the collection.  As such, we are able to find the id of all items in the list.  Because of that, we can create a delete button that when clicked, will call the delete method created in the collections file.  To view an example of the the function works, take a look at the "View Your Offers" directory.  
 [Back to top](https://github.com/textbookmania/SkyBlue/wiki/Developer-Guide)  
 ***
+##Matching an Offer  
+To match with an offer, you must have two collections to compare with.  For this instance, I will be walkthrough BuyOfferMatchList JS file located in **app/client/template/pages/BuyOffer**.  As for most templates, you will have helper functions and events functions.  Helper functions are functions used within the page itself.  Events are used when you want a specific user to do something.  In the helper function, we have functions that will return the matching list of buy offers, format dates, and check whether the offer is created by the user itself.  Note that we have created a global variable that will keep track and update the list as needed.  
+
+The template's events is where the magic happens.  When a user clicks on the class "matches", which is the "Match" button of the page, it will generate the list of sell offers that match the buy offer.  There are multiple conditions that provides extended usage such that a user can match a title, a title and an offer, a title and its condition, or all of the above.  Once it finds the exact values of the query given, it will append it to the BuyOfferMatchList variable which is then displayed through the ListBuyOfferMatches template.
